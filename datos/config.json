@@ -1,0 +1,17 @@
+{
+  "nombre": "Escuela Normal Fronteriza Tijuana",
+  "titulo": "Repositorio institucional de trabajos de titulación",
+  "correo": "",
+  "url": "",
+  "indexar": false,
+  "licenciaturas": [
+    "Educación Preescolar",
+    "Educación Primaria",
+    "Educación Física",
+    "Inclusión Educativa",
+    "Enseñanza y Aprendizaje del Inglés",
+    "Enseñanza y Aprendizaje del Español",
+    "Enseñanza y Aprendizaje de las Matemáticas"
+  ],
+  "modalidades": ["Tesis de investigación", "Informe de prácticas profesionales", "Portafolio de evidencias", "Otra modalidad autorizada"]
+}
